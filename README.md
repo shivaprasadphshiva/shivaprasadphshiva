@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Shivaprasad 👋
 
-<!--
-**shivaprasadphshiva/shivaprasadphshiva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Backend-focused Java Developer
 
-Here are some ideas to get you started:
+Spring Boot backend developer with **2+ years of solid industry experience**, focused on building **scalable REST APIs**, secure backend systems, and clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tech Stack
+
+- **Java** (17 / 21)
+- **Spring Boot**, Spring MVC
+- **Spring Security** (JWT, Role-based authorization)
+- **JPA / Hibernate**
+- **MySQL**, **PostgreSQL**
+- **JUnit 5**, Mockito
+- **Maven**, Git, IntelliJ IDEA
+- **Gradle**
+---
+
+## 🛠 What I Do
+
+- Design and build RESTful backend services  
+- Implement authentication & authorization  
+- Work with relational databases and optimize queries  
+- Write unit & integration tests  
+- Fix bugs and improve existing codebases  
+- Contribute to open-source Spring Boot projects  
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/shivaprasadphshiva  
+- LinkedIn: <https://www.linkedin.com/in/shivaprasadph95/>
+- emailId: shivaprasadph95@gmail.com
